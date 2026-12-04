@@ -1,11 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Personal Website</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Veena Grace Rosero</title>
+<meta name="description" content="El Veena Grace Rosero — instructor in the Department of Mathematics, Physics and Computer Science, University of the Philippines Mindanao. Mathematical modelling of infectious disease.">
+<style>
+  :root{
+    --bg:#fbfaf8; --ink:#1b1b1f; --muted:#5f6368; --line:#e4e1db; --accent:#0d6e6e; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  header{position:sticky;top:0;z-index:10;background:rgba(251,250,248,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{max-width:840px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .bar strong{font-size:16px;letter-spacing:.2px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+  nav a:hover,nav a.active{color:var(--accent)}
+  main{max-width:840px;margin:0 auto;padding:0 22px 80px}
+  .hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 10px;letter-spacing:-.5px}
+  .hero p.lead{margin:0;color:var(--muted);font-size:19px;max-width:36em}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .card .meta{font-size:13px;color:var(--accent);margin-bottom:8px;letter-spacing:.04em}
+  ul.plain{list-style:none;padding:0;margin:0}
+  ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}
+  ul.plain li:last-child{border-bottom:0}
+  ul.plain small{display:block;color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+  footer{padding:34px 0 10px;color:var(--muted);font-size:14px}
+  .note{font-size:14px;color:var(--muted);margin-top:26px;font-style:italic}
+  @media (max-width:560px){nav a{margin-left:12px}}
+</style>
 </head>
 <body>
-<h1>Welcome to My Personal Site</h1>
-<p>Last updated: 2024-12-03</p>
+<header>
+  <div class="bar">
+    <strong>El Veena Grace Rosero</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#links">Links</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <span class="tag">Davao, Philippines</span>
+    <h1>El Veena Grace Rosero</h1>
+    <p class="lead">Instructor in the Department of Mathematics, Physics and Computer Science at the University of the Philippines Mindanao, and a graduate student in Artificial Intelligence. Her work sits at the meeting point of applied mathematics, epidemiology and modelling.</p>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>El Veena Grace Rosero teaches mathematics and computer science at UP Mindanao while pursuing a Master of Engineering in Artificial Intelligence. Her research uses mathematical and computational models — dynamical systems, compartmental epidemic models and optimal control — to understand how infectious diseases spread and how interventions change their course.</p>
+    <p>Much of this modelling is grounded in Davao City, where the geography, district structure and animal-population dynamics shape how rabies and other diseases move through communities.</p>
+  </section>
+
+  <section id="research">
+    <h2>Selected research</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="meta">Acta Medica Philippina · 2025</div>
+        <h3>Optimal control of rabies transmission</h3>
+        <p>Optimal Control Theory Applied to Rabies Epidemiological Model with Time-dependent Vaccination in Davao City, Mindanao Island, Philippines.</p>
+      </div>
+      <div class="card">
+        <div class="meta">Philippine Journal of Science · 2022</div>
+        <h3>Rabies dynamics across Davao City districts</h3>
+        <p>Understanding Rabies Transmission Dynamics and Control in the Three Administrative Districts of Davao City Using a Modified SEIV Model.</p>
+      </div>
+    </div>
+    <p class="note">Publication list and citations on <a href="https://scholar.google.com/citations?user=j5i1QpcAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>Courses and supervision in the Department of Mathematics, Physics and Computer Science at the University of the Philippines Mindanao, spanning applied mathematics, modelling and computing.</p>
+  </section>
+
+  <section id="links">
+    <h2>Links</h2>
+    <ul class="plain">
+      <li><a href="https://scholar.google.com/citations?user=j5i1QpcAAAAJ&amp;hl=en">Google Scholar</a><small>Publications and citations</small></li>
+      <li><a href="https://www.linkedin.com/in/elveena">LinkedIn</a><small>Professional profile</small></li>
+      <li><a href="https://github.com/vrosero">GitHub</a><small>Code and projects</small></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Built as a plain static page on GitHub Pages. Last updated: <span id="upd">2026</span>.</p>
+  </footer>
+</main>
+
+<script>
+  document.getElementById('upd').textContent = new Date().toISOString().slice(0,10);
+  var links = [].slice.call(document.querySelectorAll('nav a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) {
+          links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    secs.forEach(function(s){ if (s) io.observe(s); });
+  }
+</script>
 </body>
 </html>
